@@ -111,7 +111,7 @@ onUnmounted(() => {
 					/>
 				</svg>
 			</div>
-			<h1 class="result-card__title">{{ t("PAYMENT_CHECK_FAILED") }}</h1>
+			<h2 class="result-card__title">{{ t("PAYMENT_CHECK_FAILED") }}</h2>
 			<p class="result-card__desc">{{ error }}</p>
 			<button class="btn btn--primary" @click="goHome">{{ t("BACK_TO_HOME") }}</button>
 		</div>
@@ -129,7 +129,7 @@ onUnmounted(() => {
 					/>
 				</svg>
 			</div>
-			<h1 class="result-card__title">{{ t("PAYMENT_SUCCESS") }}</h1>
+			<h2 class="result-card__title">{{ t("PAYMENT_SUCCESS") }}</h2>
 			<p class="result-card__desc">{{ t("PAYMENT_SUCCESS_DESC") }}</p>
 
 			<div class="result-card__details" v-if="result.orderNumber || result.amount">
@@ -174,7 +174,7 @@ onUnmounted(() => {
 					/>
 				</svg>
 			</div>
-			<h1 class="result-card__title">{{ t("PAYMENT_DECLINED") }}</h1>
+			<h2 class="result-card__title">{{ t("PAYMENT_DECLINED") }}</h2>
 			<p class="result-card__desc">
 				{{ result?.errorMessage || t("PAYMENT_DECLINED_DESC") }}
 			</p>

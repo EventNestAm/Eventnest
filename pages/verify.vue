@@ -46,12 +46,12 @@ const reasonText = computed(() => {
 		</div>
 
 		<div v-else-if="status === 'ok'" class="state ok">
-			<h1>✅ Վավեր տոմս</h1>
+			<h2>✅ Վավեր տոմս</h2>
 			<p v-if="result?.name">Բարի գալուստ, {{ result.name }}</p>
 		</div>
 
 		<div v-else class="state fail">
-			<h1>❌ {{ reasonText }}</h1>
+			<h2>❌ {{ reasonText }}</h2>
 		</div>
 	</div>
 </template>

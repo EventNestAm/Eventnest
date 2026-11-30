@@ -15,11 +15,11 @@ const localePath = useLocalePath();
 					{{ t("WE_GROW") }} {{ t("WITH_YOU") }}
 				</p>
 
-				<h1
+				<h2
 					class="font-display text-4xl md:text-6xl xl:text-7xl font-bold tracking-tight text-white"
 				>
 					EventNest
-				</h1>
+				</h2>
 
 				<p
 					class="text-base sm:text-lg mt-5 text-[#C7C1E0] max-w-xl font-medium uppercase tracking-wide"

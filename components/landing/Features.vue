@@ -76,11 +76,11 @@ const onSlideChange = (swiper) => {
 		>
 			{{ t("QUIZ") }}
 		</p>
-		<h1
+		<h2
 			class="font-display text-2xl sm:text-3xl md:text-4xl font-bold text-[#1C1530] text-center tracking-tight uppercase"
 		>
 			{{ t("YOU_WILL_FIND") }}
-		</h1>
+		</h2>
 
 		<div
 			class="flex flex-col md:flex-row gap-8 items-stretch justify-center mt-10 md:mt-14 overflow-hidden"
