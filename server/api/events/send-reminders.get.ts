@@ -22,7 +22,7 @@ export default defineEventHandler(async (event) => {
 		if (e.reminderSent || !e.date) return false;
 		const diff = daysFromToday(e.date);
 		if (diff < 0) return false;
-		return diff === 2 || diff === 3;
+		return diff === 2;
 	});
 
 	if (!dueEvents.length) {
