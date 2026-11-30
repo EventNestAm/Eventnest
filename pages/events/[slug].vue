@@ -253,11 +253,11 @@ useHead({
 								: event.category || t("EVENT_NOT_FOUND")
 						}}
 					</p>
-					<h1
+					<h2
 						class="font-display text-[2.25rem] leading-[1.05] sm:text-6xl font-bold text-white mb-5 mt-10 tracking-tight"
 					>
 						{{ event.title }}
-					</h1>
+					</h2>
 					<p class="text-[#C7C1E0] text-base sm:text-lg max-w-xl mx-auto leading-relaxed">
 						{{ event.description }}
 					</p>
