@@ -145,6 +145,7 @@ export interface EventRow {
 	title: string;
 	date: string;
 	location: string;
+	slug?: string;
 	reminderSent: boolean;
 }
 
@@ -245,6 +246,7 @@ export async function getEvents(config: ReturnType<typeof useRuntimeConfig>): Pr
 		date: r[1] || "",
 		location: r[2] || "",
 		reminderSent: r[4] === "TRUE",
+		slug: r[5]?.trim() || undefined,
 	}));
 }
 

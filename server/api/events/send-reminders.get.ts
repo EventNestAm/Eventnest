@@ -34,6 +34,8 @@ export default defineEventHandler(async (event) => {
 		return { success: true, remindersSent: 0, note: "No guest emails found." };
 	}
 
+	const siteUrl = String((config.public as any)?.siteUrl || "https://www.eventnest.am");
+
 	const transporter = nodemailer.createTransport({
 		host: config.mailHost as string,
 		port: Number(config.mailPort || 465),
@@ -46,6 +48,8 @@ export default defineEventHandler(async (event) => {
 
 	let sentCount = 0;
 	for (const e of dueEvents) {
+		const eventUrl = e.slug ? `${siteUrl}/hy/events/${e.slug}` : siteUrl;
+
 		await transporter.sendMail({
 			from: `"Eventnest" <${config.mailUser}>`,
 			bcc: recipients,
@@ -55,6 +59,7 @@ export default defineEventHandler(async (event) => {
 				<p><strong>${e.title}</strong> շուտով է!</p>
 				<p>🗓️ ${e.date}</p>
 				<p>📍 ${e.location}</p>
+				<p><a href="${eventUrl}">Մանրամասները՝ մեր կայքում 💻</a></p>
 			`,
 		});
 		await markReminderSent(config, e.rowNumber);
