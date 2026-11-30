@@ -22,9 +22,9 @@ useSeoMeta({
 		></div>
 
 		<h1 class="text-6xl md:text-8xl font-extrabold text-[#00308f] mb-6">404</h1>
-		<h2 class="text-2xl md:text-4xl font-semibold text-[#00308f]/90 mb-4">
+		<h3 class="text-2xl md:text-4xl font-semibold text-[#00308f]/90 mb-4">
 			Oops! Page not found
-		</h2>
+		</h3>
 		<p class="text-[#00308f]/70 mb-8 max-w-md">
 			The page you are looking for does not exist, or has been moved. Don’t worry, you can go
 			back to the homepage and continue exploring Eventnest.
