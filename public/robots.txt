@@ -1,4 +1,17 @@
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 User-agent: *
 Allow: /
- 
+
 Sitemap: https://www.eventnest.am/sitemap.xml
