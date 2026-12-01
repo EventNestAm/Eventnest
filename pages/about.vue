@@ -82,9 +82,9 @@ useHead({
 			<p class="font-mono text-[11px] tracking-[0.35em] text-[#FF6F4D] mb-4 uppercase">
 				{{ t("ABOUT_US") }}
 			</p>
-			<h1 class="font-display text-3xl sm:text-5xl font-bold text-white tracking-tight mb-5">
+			<h2 class="font-display text-3xl sm:text-5xl font-bold text-white tracking-tight mb-5">
 				{{ t("ABOUT_US") }}
-			</h1>
+			</h2>
 			<p class="text-[#C7C1E0] text-base sm:text-lg leading-relaxed">{{ t("WE_ARE") }}</p>
 		</div>
 	</section>
