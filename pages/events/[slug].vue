@@ -188,9 +188,9 @@ useHead({
 				<p class="font-mono text-[11px] tracking-[0.35em] text-[#FF6F4D] mb-4 uppercase">
 					{{ Array.isArray(event.category) ? event.category.join(", ") : event.category }}
 				</p>
-				<h1 class="font-display text-2xl sm:text-3xl font-bold text-white mb-3">
+				<h2 class="font-display text-2xl sm:text-3xl font-bold text-white mb-3">
 					{{ event.title }}
-				</h1>
+				</h2>
 				<h2 class="font-display text-xl font-bold text-white mb-4">
 					{{ t("EVENT_ENDED") }}
 				</h2>
