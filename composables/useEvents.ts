@@ -1252,7 +1252,7 @@ export function useEvents() {
       time: "19:30",
       price: "4000 AMD",
       location: "Loft - Մոսկովյան 3Ա",
-      image: "/images/events/kh.jpeg",
+      image: "/images/events/kgurbat.jpeg",
       description:
         t("KARGIN_QUIZ_TITLE"),
       category: [t("QUIZ"), t("KARGIN")],
