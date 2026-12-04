@@ -1248,7 +1248,7 @@ export function useEvents() {
       title: `Կարգին հաղորդման ${t("QUIZ_TITLE")} `,
       slug: "kargin-haxordman-quiz-23",
       titleDesc: "An evening of emotions and people like you",
-      date: "2026-12-11",
+      date: "2026-12-10",
       time: "19:30",
       price: "4000 AMD",
       location: "Loft - Մոսկովյան 3Ա",
