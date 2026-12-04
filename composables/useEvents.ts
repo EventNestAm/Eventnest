@@ -1243,23 +1243,23 @@ export function useEvents() {
       emailSent: false, groupName: true, isSoldout: true, quantity: 10,
       pricePerPerson: 4000
     },
-    // {
-    //   id: 72,
-    //   title: `Կարգին Սերիալ ${t("QUIZ_TITLE")}`,
-    //   slug: "kargin-serial-quiz-7",
-    //   titleDesc: "An evening of emotions and people like you",
-    //   date: "2026-12-03",
-    //   time: "19:30",
-    //   price: "4000 AMD",
-    //   location: "Loft - Մոսկովյան 3Ա",
-    //   image: "/images/events/ks.jpeg",
-    //   description:
-    //     t("KARGIN_SERIAL_TITLE"),
-    //   category: [t("QUIZ"), t("KARGIN")],
-    //   eventDate: true,
-    //   emailSent: false, groupName: true, quantity: 28,
-    //   pricePerPerson: 4000
-    // },
+    {
+      id: 72,
+      title: `Կարգին հաղորդման ${t("QUIZ_TITLE")} `,
+      slug: "kargin-haxordman-quiz-23",
+      titleDesc: "An evening of emotions and people like you",
+      date: "2026-12-11",
+      time: "19:30",
+      price: "4000 AMD",
+      location: "Loft - Մոսկովյան 3Ա",
+      image: "/images/events/kh.jpeg",
+      description:
+        t("KARGIN_QUIZ_TITLE"),
+      category: [t("QUIZ"), t("KARGIN")],
+      eventDate: true,
+      emailSent: false, groupName: true, isSoldout: false, quantity: 40,
+      pricePerPerson: 4000
+    },
   ])
   const eventsWithStatus = computed(() =>
     events.value.map(event => {
