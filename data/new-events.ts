@@ -137,4 +137,11 @@ export const newEvents: NewEventAnnouncement[] = [
     location: "Loft - Մոսկովյան 3Ա",
     slug: "kargin-serial-quiz-7",
   },
+  {
+    id: 72,
+    title: `Կարգին հաղորդման Քվիզ`,
+    date: "2026-12-10",
+    location: "Loft - Մոսկովյան 3Ա",
+    slug: "kargin-haxordman-quiz-23",
+  },
 ]
