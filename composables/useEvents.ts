@@ -1258,7 +1258,7 @@ export function useEvents() {
       category: [t("QUIZ"), t("KARGIN")],
       eventDate: true,
       emailSent: false, groupName: true, isSoldout: false, quantity: 26,
-      pricePerPerson: 4000
+      pricePerPerson: 3000
     },
     {
       id: 73,
