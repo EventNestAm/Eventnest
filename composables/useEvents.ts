@@ -1250,7 +1250,7 @@ export function useEvents() {
       titleDesc: "An evening of emotions and people like you",
       date: "2026-12-10",
       time: "19:30",
-      price: "4000 AMD",
+      price: "3000 AMD",
       location: "Loft - Մոսկովյան 3Ա",
       image: "/images/events/kgurbat.jpeg",
       description:
@@ -1259,6 +1259,23 @@ export function useEvents() {
       eventDate: true,
       emailSent: false, groupName: true, isSoldout: false, quantity: 26,
       pricePerPerson: 4000
+    },
+    {
+      id: 73,
+      title: `${t("HOME_ALONE")} ${t("MOVIEWATCHANDQUIZ")}`,
+      slug: "home-alone",
+      titleDesc: "An evening of emotions and people like you",
+      date: "2026-12-24",
+      time: "19:30",
+      price: "3000 AMD",
+      location: "31 Moskovyan Street",
+      image: "/images/events/homealone.jpeg",
+      description:
+        t("MOVIEWATCHANDQUIZDESC"),
+      category: [t("QUIZ"), t("MOVIES")],
+      eventDate: true,
+      emailSent: false, groupName: true, isSoldout: false, quantity: 40,
+      pricePerPerson: 3000
     },
   ])
   const eventsWithStatus = computed(() =>
