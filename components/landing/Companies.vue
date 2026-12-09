@@ -4,6 +4,12 @@ const logos = [
 		src: "/partners/loft.jpg",
 		link: "https://www.instagram.com/loft.yerevan/",
 	},
+
+	{
+		src: "/partners/dahook.png",
+		link: "https://dahookbeerhouse.am/",
+	},
+
 	{
 		src: "/partners/bloomhills.png",
 		link: "https://bloomhillscider.com/",
