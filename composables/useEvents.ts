@@ -1268,11 +1268,28 @@ export function useEvents() {
       date: "2026-12-24",
       time: "19:30",
       price: "3000 AMD",
-      location: "31 Moskovyan Street",
+      location: "Dahook - Մոսկովյան 31",
       image: "/images/events/homealone.jpeg",
       description:
         t("MOVIEWATCHANDQUIZDESC"),
       category: [t("QUIZ"), t("MOVIES")],
+      eventDate: true,
+      emailSent: false, groupName: true, isSoldout: false, quantity: 40,
+      pricePerPerson: 3000
+    },
+    {
+      id: 74,
+      title: `${t("MUSICIAL_TITLE")} ${t("QUIZ_TITLE")}`,
+      slug: "music-quiz-6",
+      titleDesc: "An evening of emotions and people like you",
+      date: "2026-12-19",
+      time: "19:30",
+      price: "3000 AMD",
+      location: "Loft - Մոսկովյան 3Ա",
+      image: "/images/events/musiccent.jpeg",
+      description:
+        t("MUSIC_TITLE"),
+      category: [t("QUIZ"), t("MUSIC")],
       eventDate: true,
       emailSent: false, groupName: true, isSoldout: false, quantity: 40,
       pricePerPerson: 3000
