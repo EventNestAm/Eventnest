@@ -7,7 +7,7 @@ const logos = [
 
 	{
 		src: "/partners/dahook.png",
-		link: "https://dahookbeerhouse.am/",
+		link: "https://dahookbeerhouse.am/ ",
 	},
 
 	{
