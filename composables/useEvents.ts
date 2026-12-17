@@ -1274,7 +1274,7 @@ export function useEvents() {
         t("MOVIEWATCHANDQUIZDESC"),
       category: [t("QUIZ"), t("MOVIES")],
       eventDate: true,
-      emailSent: false, groupName: true, isSoldout: false, quantity: 21,
+      emailSent: false, groupName: true, isSoldout: false, quantity: 15,
       pricePerPerson: 3000
     },
     {
@@ -1291,7 +1291,7 @@ export function useEvents() {
         t("MUSIC_TITLE"),
       category: [t("QUIZ"), t("MUSIC")],
       eventDate: true,
-      emailSent: false, groupName: true, isSoldout: false, quantity: 16,
+      emailSent: false, groupName: true, isSoldout: false, quantity: 10,
       pricePerPerson: 3000
     },
   ])
