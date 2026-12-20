@@ -145,10 +145,17 @@ export const newEvents: NewEventAnnouncement[] = [
     slug: "kargin-haxordman-quiz-23",
   },
   {
-    id: 72,
+    id: 73,
     title: `Երաժշտական Քվիզ`,
     date: "2026-12-19",
     location: "Loft - Մոսկովյան 3Ա",
     slug: "music-quiz-6",
+  },
+  {
+    id: 74,
+    title: `Տանը մենակ Ֆիլմի դիտում և քվիզ`,
+    date: "2026-12-24",
+    location: "Dahook - Մոսկովյան 31",
+    slug: "home-alone",
   },
 ]
