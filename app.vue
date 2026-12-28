@@ -35,9 +35,9 @@ useHead(() => ({
 		lang: currentLocaleData.value?.language || "hy",
 	},
 	link: [
-		{ rel: "icon", type: "image/x-icon", href: "/favicon.ico?v=2" },
- 		{ rel: "icon", type: "image/png", sizes: "512x512", href: "/favicon.png?v=2" },
- 		{ rel: "apple-touch-icon", sizes: "180x180", href: "/favicon.png?v=2" },
+		{ rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
+		{ rel: "icon", type: "image/png", sizes: "192x192", href: "/favicon.png" },
+		{ rel: "apple-touch-icon", href: "/favicon.png" },
 		{ rel: "canonical", href: `https://www.eventnest.am${route.path}` },
 		...locales.value.map((l) => ({
 			rel: "alternate",
@@ -108,7 +108,7 @@ useHead(() => ({
 			tagPosition: "bodyClose",
 		},
 	],
-});
+}));
 const showScroll = ref(false);
 
 const checkScroll = () => {
