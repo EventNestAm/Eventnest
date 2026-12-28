@@ -18,11 +18,11 @@ useSeoMeta({
 	ogImageWidth: 1200,
 	ogImageHeight: 630,
 	ogUrl: () => `https://www.eventnest.am${route.path}`,
-	ogLocale: () => currentLocaleData.value?.iso?.replace("-", "_") ?? "hy_AM",
+	ogLocale: () => currentLocaleData.value?.language?.replace("-", "_") ?? "hy_AM",
 	ogLocaleAlternate: () =>
 		locales.value
 			.filter((l) => l.code !== locale.value)
-			.map((l) => l.iso?.replace("-", "_"))
+			.map((l) => l.language?.replace("-", "_"))
 			.filter(Boolean),
 	twitterCard: "summary_large_image",
 	twitterTitle: () => t("SEO_HOME_TITLE"),
@@ -30,15 +30,18 @@ useSeoMeta({
 	twitterImage: "https://www.eventnest.am/og/eventnest-og.jpg",
 });
 
-useHead({
+useHead(() => ({
 	htmlAttrs: {
-		lang: computed(() => currentLocaleData.value?.iso || "hy"),
+		lang: currentLocaleData.value?.language || "hy",
 	},
 	link: [
+		{ rel: "icon", type: "image/x-icon", href: "/favicon.ico?v=2" },
+ 		{ rel: "icon", type: "image/png", sizes: "512x512", href: "/favicon.png?v=2" },
+ 		{ rel: "apple-touch-icon", sizes: "180x180", href: "/favicon.png?v=2" },
 		{ rel: "canonical", href: `https://www.eventnest.am${route.path}` },
 		...locales.value.map((l) => ({
 			rel: "alternate",
-			hreflang: l.iso,
+			hreflang: l.language,
 			href: `https://www.eventnest.am${switchLocalePath(l.code)}`,
 		})),
 		{
